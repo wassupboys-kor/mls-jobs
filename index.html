@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>임상병리사 채용 허브 (자동 최신화)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 p-4 md:p-8">
+  <div class="max-w-6xl mx-auto">
+    <header class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 mb-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+      <div>
+        <span class="text-xs font-bold text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full">2027.2 졸업예정 · 신입 · 인턴 맞춤</span>
+        <h1 class="text-2xl font-bold mt-2">전국 대학·종합병원 임상병리사 채용 허브</h1>
+        <p class="text-sm text-slate-500 mt-1">진단검사의학과 · 생리기능 · 핵의학과 전용 (병리과 제외)</p>
+      </div>
+      <div class="text-right">
+        <div id="lastUpdated" class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">업데이트 확인 중...</div>
+      </div>
+    </header>
+
+    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 mb-6 flex flex-wrap gap-3">
+      <input id="searchInput" type="text" placeholder="병원명 또는 공고명 검색..." class="border border-slate-300 rounded-lg px-3 py-2 text-sm flex-1 min-w-[200px]" />
+      <select id="partFilter" class="border border-slate-300 rounded-lg px-3 py-2 text-sm">
+        <option value="ALL">전체 파트 (진단/생리/핵의학)</option>
+        <option value="진단검사의학과">진단검사의학과</option>
+        <option value="생리기능">생리기능</option>
+        <option value="핵의학과">핵의학과</option>
+      </select>
+      <select id="typeFilter" class="border border-slate-300 rounded-lg px-3 py-2 text-sm">
+        <option value="ALL">전체 고용형태 (신입·인턴)</option>
+        <option value="인턴">인턴·청년인턴</option>
+        <option value="신입">신입·정규·계약</option>
+      </select>
+    </div>
+
+    <div id="jobGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  </div>
+
+  <script>
+    let allJobs = [];
+
+    async function loadJobs() {
+      try {
+        const res = await fetch('./jobs.json?t=' + Date.now());
+        const data = await res.json();
+        document.getElementById('lastUpdated').textContent = '마지막 자동 갱신: ' + data.updated_at;
+        allJobs = data.jobs || [];
+        renderJobs();
+      } catch (e) {
+        document.getElementById('lastUpdated').textContent = '데이터 로딩 대기 중 (첫 자동 실행 후 표시됩니다)';
+      }
+    }
+
+    function renderJobs() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const part = document.getElementById('partFilter').value;
+      const type = document.getElementById('typeFilter').value;
+
+      const filtered = allJobs.filter(job => {
+        const matchQ = job.hospital.toLowerCase().includes(q) || job.title.toLowerCase().includes(q);
+        const matchPart = part === 'ALL' || job.part.includes(part);
+        const matchType = type === 'ALL' || job.type.includes(type);
+        return matchQ && matchPart && matchType;
+      });
+
+      const grid = document.getElementById('jobGrid');
+      if (filtered.length === 0) {
+        grid.innerHTML = '<div class="col-span-full text-center py-12 text-slate-400">조건에 맞는 공고가 없습니다.</div>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(job => `
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-teal-400 transition">
+          <div>
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-teal-50 text-teal-700">${job.part}</span>
+              <span class="text-xs font-semibold text-slate-500">${job.deadline}</span>
+            </div>
+            <h2 class="font-bold text-lg text-slate-900">${job.hospital}</h2>
+            <p class="text-sm text-slate-700 mt-1 line-clamp-2">${job.title}</p>
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              <span class="text-xs bg-slate-100 text-slate-600 px-2 py-0.5 rounded">${job.region}</span>
+              <span class="text-xs bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded">${job.type}</span>
+            </div>
+          </div>
+          <a href="${job.url}" target="_blank" rel="noopener noreferrer" class="mt-4 block text-center bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold py-2 rounded-lg transition">
+            실제 공고 바로가기 ↗
+          </a>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', renderJobs);
+    document.getElementById('partFilter').addEventListener('change', renderJobs);
+    document.getElementById('typeFilter').addEventListener('change', renderJobs);
+    loadJobs();
+  </script>
+</body>
+</html>
+오른쪽 위 초록색 Commit changes... 버튼을 누르고, 작은 창이 뜨면 초록색 Commit changes 버튼을 한 번 더 누릅니다.
+
+4단계: 두 번째 파일(update_jobs.py) 만들기 (1분)
+파일 목록 위쪽 오른쪽에 있는 Add file 버튼을 누르고 Create new file 을 클릭합니다.
+
+Name your file... 칸에 update_jobs.py 라고 똑같이 적습니다.
+
+아래 빈 칸에 아래 코드를 통째로 복사해서 붙여넣기 합니다.
+
+Python
+import json
+import urllib.request
+import urllib.parse
+from datetime import datetime, timezone, timedelta
+from bs4 import BeautifulSoup
+
+KST = timezone(timedelta(hours=9))
+now_str = datetime.now(KST).strftime("%Y-%m-%d %H:%M KST")
+
+base_hospitals = [
+    {"hospital": "서울대학교병원", "title": "공식 채용사이트 (신입·인턴 수시확인)", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "서울", "deadline": "상시확인", "url": "https://recruit.snuh.org/"},
+    {"hospital": "분당서울대학교병원", "title": "특수검사부 등 보건직(임상병리사) 채용관", "part": "생리기능·진단검사의학과", "type": "인턴·신입", "region": "경기", "deadline": "공식채용관", "url": "https://snubh.recruiter.co.kr/"},
+    {"hospital": "서울아산병원", "title": "인재채용 공식 사이트", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "서울", "deadline": "공식채용관", "url": "http://recruit.amc.seoul.kr/"},
+    {"hospital": "삼성서울병원", "title": "인재채용 공식 사이트", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "서울", "deadline": "공식채용관", "url": "http://www.samsunghospital.com/home/recruit/main.do"},
+    {"hospital": "연세의료원(세브란스)", "title": "신촌·강남·용인 통합 채용사이트", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "서울·경기", "deadline": "공식채용관", "url": "https://recruit.severance.healthcare/recruit/index.do"},
+    {"hospital": "경북대학교병원", "title": "채용공고 공식 게시판", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "대구", "deadline": "공식채용관", "url": "https://knuh.kr/content/04information/02_01.asp"},
+    {"hospital": "칠곡경북대학교병원", "title": "채용공고 공식 게시판", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "대구", "deadline": "공식채용관", "url": "https://www.knuch.kr/content/04info/11_01.asp"},
+    {"hospital": "계명대학교 동산병원", "title": "채용공고 공식 게시판", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "대구", "deadline": "공식채용관", "url": "https://dongsan.dsmc.or.kr:49870/content/03intro/04_01.php"},
+    {"hospital": "대구가톨릭대학교병원", "title": "채용사이트 공식 홈", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "대구", "deadline": "공식채용관", "url": "https://dcmc.recruiter.co.kr/career/home"},
+    {"hospital": "양산부산대학교병원", "title": "채용사이트 공식 홈", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "경남", "deadline": "공식채용관", "url": "https://pnuyh.recruiter.co.kr/career/home"},
+    {"hospital": "충남대학교병원", "title": "채용사이트 공식 홈", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "대전", "deadline": "공식채용관", "url": "https://cnuhinsa.recruiter.co.kr/career/home"},
+    {"hospital": "전남대학교병원", "title": "채용공고 공식 게시판", "part": "진단검사의학과·생리기능·핵의학과", "type": "신입·인턴", "region": "광주", "deadline": "공식채용관", "url": "https://www.cnuh.com/cnuh/recruit/info.cs"}
+]
+
+crawled_jobs = []
+try:
+    query = urllib.parse.quote("임상병리사")
+    url = f"https://www.saramin.co.kr/zf_user/search/recruit?searchType=search&searchword={query}&exp_cd=1"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    html = urllib.request.urlopen(req, timeout=10).read().decode("utf-8", errors="ignore")
+    soup = BeautifulSoup(html, "html.parser")
+
+    for item in soup.select(".item_recruit")[:25]:
+        title_el = item.select_one(".job_tit a")
+        corp_el = item.select_one(".corp_name a")
+        date_el = item.select_one(".job_date .date")
+        cond_el = item.select_one(".job_condition")
+        if not title_el or not corp_el:
+            continue
+
+        title = title_el.get_text(strip=True)
+        hospital = corp_el.get_text(strip=True)
+        deadline = date_el.get_text(strip=True) if date_el else "채용시마감"
+        cond_text = cond_el.get_text(" ", strip=True) if cond_el else ""
+        link = "https://www.saramin.co.kr" + title_el["href"]
+
+        if any(bad in title for bad in ["조직병리", "해부병리", "세포병리", "병리과"]):
+            continue
+
+        part = "진단검사의학과"
+        if any(k in title for k in ["생리", "기능", "심전도", "뇌파", "초음파", "폐기능"]):
+            part = "생리기능"
+        elif "핵의학" in title:
+            part = "핵의학과"
+
+        job_type = "인턴" if "인턴" in title else "신입·졸업예정"
+        region = cond_text.split()[0] if cond_text else "전국"
+
+        crawled_jobs.append({
+            "hospital": hospital,
+            "title": title,
+            "part": part,
+            "type": job_type,
+            "region": region,
+            "deadline": deadline,
+            "url": link
+        })
+except Exception as e:
+    print("Crawl warning:", e)
+
+output = {
+    "updated_at": now_str,
+    "jobs": crawled_jobs + base_hospitals
+}
+
+with open("jobs.json", "w", encoding="utf-8") as f:
+    json.dump(output, f, ensure_ascii=False, indent=2)
