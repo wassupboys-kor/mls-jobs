@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-20 09:34 KST",
+  "updated_at": "2026-12-21 10:03 KST",
   "jobs": [
-    {
-      "hospital": "고려대학교구로병원",
-      "title": "순환기내과(심장초음파실)계약직임상병리사모집(대체인력)",
-      "part": "생리기능",
-      "type": "신입·졸업예정",
-      "region": "서울",
-      "deadline": "오늘마감",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840564&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
-    },
-    {
-      "hospital": "인제대학교일산백병원",
-      "title": "일산백병원 진단검사의학과 비정규직임상병리사(신규) 모집",
-      "part": "진단검사의학과",
-      "type": "신입·졸업예정",
-      "region": "경기",
-      "deadline": "오늘마감",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55773421&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
-    },
     {
       "hospital": "(의)이원의료재단",
       "title": "이원의료재단 야간 신입임상병리사(진단검사분야)  채용 공고",
@@ -26,7 +8,7 @@
       "type": "신입·졸업예정",
       "region": "인천",
       "deadline": "~ 01/05(화)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55866441&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55866441&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(의)상운의료재단",
@@ -35,7 +17,7 @@
       "type": "신입·졸업예정",
       "region": "경기",
       "deadline": "~ 01/30(토)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870633&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870633&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "대한항공씨앤디서비스(주)",
@@ -44,25 +26,16 @@
       "type": "인턴",
       "region": "서울",
       "deadline": "~ 12/27(일)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870965&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870965&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
-      "hospital": "(주)지씨셀",
-      "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (동대구)",
+      "hospital": "(주)제이디티씨",
+      "title": "[신입] 인사총무 사무지원 담당자 채용",
       "part": "진단검사의학과",
       "type": "신입·졸업예정",
-      "region": "대구",
-      "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55729775&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
-    },
-    {
-      "hospital": "채비(주)",
-      "title": "채비(주) 전기안전관리 담당자 채용",
-      "part": "진단검사의학과",
-      "type": "신입·졸업예정",
-      "region": "대구",
-      "deadline": "~ 12/23(수)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55856411&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "region": "경기",
+      "deadline": "~ 01/06(수)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769595&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -71,7 +44,7 @@
       "type": "신입·졸업예정",
       "region": "서울",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55467834&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55467834&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -80,7 +53,7 @@
       "type": "신입·졸업예정",
       "region": "부산",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55716535&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55716535&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -89,7 +62,7 @@
       "type": "신입·졸업예정",
       "region": "전북",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755082&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755082&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -98,16 +71,7 @@
       "type": "신입·졸업예정",
       "region": "충남",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55773199&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
-    },
-    {
-      "hospital": "(주)지씨셀",
-      "title": "[녹십자그룹] GC셀 검체 관리 서비스 매니저 채용 (송도)",
-      "part": "진단검사의학과",
-      "type": "신입·졸업예정",
-      "region": "인천",
-      "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783039&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55773199&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -116,7 +80,7 @@
       "type": "신입·졸업예정",
       "region": "경남",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782384&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782384&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -125,7 +89,7 @@
       "type": "신입·졸업예정",
       "region": "경기",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55795636&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55795636&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -134,7 +98,7 @@
       "type": "신입·졸업예정",
       "region": "경기",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808765&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808765&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -143,7 +107,7 @@
       "type": "신입·졸업예정",
       "region": "경기",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55831692&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55831692&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "근로복지공단 동해병원",
@@ -152,25 +116,7 @@
       "type": "인턴",
       "region": "강원",
       "deadline": "~ 12/23(수)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55865053&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
-    },
-    {
-      "hospital": "(주)칸테크",
-      "title": "㈜칸테크 영업관리 신입 채용",
-      "part": "진단검사의학과",
-      "type": "신입·졸업예정",
-      "region": "서울",
-      "deadline": "진행예정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870776&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
-    },
-    {
-      "hospital": "(주)한금",
-      "title": "양산공장 현장직 사원 모집",
-      "part": "진단검사의학과",
-      "type": "신입·졸업예정",
-      "region": "경남",
-      "deadline": "~ 01/16(토)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55864077&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55865053&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)아이젠텍",
@@ -179,7 +125,7 @@
       "type": "인턴",
       "region": "경기",
       "deadline": "~ 01/13(수)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55830992&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55830992&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)알앤에스",
@@ -188,7 +134,7 @@
       "type": "신입·졸업예정",
       "region": "부산",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55453228&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55453228&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -197,7 +143,7 @@
       "type": "신입·졸업예정",
       "region": "서울",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782894&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782894&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -206,7 +152,7 @@
       "type": "신입·졸업예정",
       "region": "서울",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782906&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782906&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)지씨셀",
@@ -215,7 +161,7 @@
       "type": "신입·졸업예정",
       "region": "경기",
       "deadline": "채용시",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782899&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782899&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "(주)에스엘메디케어",
@@ -224,7 +170,61 @@
       "type": "신입·졸업예정",
       "region": "서울",
       "deadline": "~ 12/28(월)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55697854&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=cf6a4af1-3770-4785-92ae-d205d9895d25"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55697854&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
+    },
+    {
+      "hospital": "세종스포츠정형외과의원",
+      "title": "[세종스포츠정형외과] 원무과 확장이전충원 채용공고",
+      "part": "진단검사의학과",
+      "type": "신입·졸업예정",
+      "region": "서울",
+      "deadline": "~ 01/02(토)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55472454&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
+    },
+    {
+      "hospital": "(주)삼광랩트리",
+      "title": "[삼광랩트리]검체관리 및 거래처담당 정규직 전환형 채용(대전1)",
+      "part": "진단검사의학과",
+      "type": "신입·졸업예정",
+      "region": "대전",
+      "deadline": "~ 01/02(토)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55745576&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
+    },
+    {
+      "hospital": "(주)삼광랩트리",
+      "title": "[삼광랩트리]검체관리 및 거래처 담당 정규직 전환형 채용(동탄)",
+      "part": "진단검사의학과",
+      "type": "신입·졸업예정",
+      "region": "경기",
+      "deadline": "~ 01/02(토)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55745594&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
+    },
+    {
+      "hospital": "(주)삼광랩트리",
+      "title": "[삼광랩트리]검체관리 및 거래처 담당 정규직 전환형 채용(진주)",
+      "part": "진단검사의학과",
+      "type": "신입·졸업예정",
+      "region": "경남",
+      "deadline": "~ 01/03(일)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755852&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
+    },
+    {
+      "hospital": "(주)삼광랩트리",
+      "title": "[삼광랩트리]검체관리 및 거래처 담당 정규직 전환형 채용(통영)",
+      "part": "진단검사의학과",
+      "type": "신입·졸업예정",
+      "region": "경남",
+      "deadline": "~ 01/02(토)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55745561&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
+    },
+    {
+      "hospital": "(주)삼광랩트리",
+      "title": "[삼광랩트리]검체관리 및 거래처 담당 정규직 전환형 채용(강남)",
+      "part": "진단검사의학과",
+      "type": "신입·졸업예정",
+      "region": "경기",
+      "deadline": "~ 01/02(토)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55745587&location=ts&searchword=%EC%9E%84%EC%83%81%EB%B3%91%EB%A6%AC%EC%82%AC&searchType=search&paid_fl=n&search_uuid=5810ae6c-87e9-424e-9ce2-868dcf7e51d2"
     },
     {
       "hospital": "서울대학교병원",
